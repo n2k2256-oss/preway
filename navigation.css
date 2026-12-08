@@ -1,0 +1,4 @@
+.footer-top{position:absolute;right:6.25cqw;bottom:6cqw;padding:12px 0;background:none;color:white;border:0;border-bottom:1px solid #ffffff77;font-family:inherit;font-size:16px;line-height:1.5;cursor:pointer}
+.footer-top:hover{border-color:white}
+.footer-top:focus-visible{outline:3px solid #ffbe42;outline-offset:4px}
+@media(max-width:800px){.footer-top{left:24px;right:auto;bottom:28px;font-size:15px}}

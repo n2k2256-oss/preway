@@ -1,0 +1,33 @@
+/* Scroll fills the route from the first step to the fourth, in both directions. */
+.process.has-scroll-driven{overflow:visible;--process-progress:0}
+.process-pin{position:relative;width:100%;height:56.25cqw;background:white}
+.process.has-scroll-driven .process-steps:before{background:#e4e7ec}
+.process.has-scroll-driven .process-steps:after{content:'';position:absolute;left:12.5%;right:12.5%;top:0;height:2px;background:#155eef;transform:scaleX(var(--process-progress));transform-origin:left center;pointer-events:none}
+.process.has-scroll-driven .process-steps article{z-index:1}
+.process.has-scroll-driven .process-steps article>span,
+.process.has-scroll-driven .process-steps article h3,
+.process.has-scroll-driven .process-steps article p{color:#8a93a3;transition:color .35s ease}
+.process.has-scroll-driven .process-steps article.is-complete>span,
+.process.has-scroll-driven .process-steps article.is-complete h3,
+.process.has-scroll-driven .process-steps article.is-complete p,
+.process.has-scroll-driven .process-steps article.is-current>span,
+.process.has-scroll-driven .process-steps article.is-current h3,
+.process.has-scroll-driven .process-steps article.is-current p{color:#155eef}
+.process.has-scroll-driven .process-steps .step-halo{opacity:0;transition:opacity .3s ease;pointer-events:none}
+.process.has-scroll-driven .process-steps .is-current .step-halo{opacity:1}
+.process-progress-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(min-width:801px) and (prefers-reduced-motion:no-preference){
+  .process.process-pinned{height:240vh;min-height:112.5cqw}
+  .process-pinned .process-pin{position:sticky;top:0;height:max(100svh,56.25cqw)}
+}
+@media(max-width:800px){
+  .process-pin{height:auto}
+  .process.has-scroll-driven .process-steps:before,
+  .process.has-scroll-driven .process-steps:after{display:block;left:0;right:0;top:-22px;height:2px}
+}
+@media(prefers-reduced-motion:reduce){
+  .process.has-scroll-driven .process-steps article>span,
+  .process.has-scroll-driven .process-steps article h3,
+  .process.has-scroll-driven .process-steps article p,
+  .process.has-scroll-driven .process-steps .step-halo{transition:none}
+}

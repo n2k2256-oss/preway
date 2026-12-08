@@ -1,0 +1,23 @@
+.preview-image02{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s;background:#f9f9fa}
+.preview-media.is-image02 .preview-image02{opacity:1;visibility:visible}
+.preview-media.is-image02 .preview-map{opacity:0}
+.scene02{position:absolute;inset:0;background:#f9f9fa;width:1104px;height:690px;font-family:var(--kr);color:#111d32}
+.scene02-status{position:absolute;left:0;top:0;width:1104px;height:36.8px;background:white;display:flex;align-items:center;padding:0 27.6px;gap:28px}
+.scene02-brand{color:#196eff;font:400 16.1px var(--en)}
+.scene02-parking{color:white;background:#196eff;border-radius:17.25px;font-size:11.5px;font-weight:600;padding:5px 14px}
+.scene02-time{margin-left:auto;color:#64748b;font-size:11.5px;display:flex;gap:72px}
+.scene02-road{position:absolute;left:0;top:36.8px;width:1104px;height:584.2px;overflow:hidden;background:#f1f4f7}
+.scene02-road video{position:absolute;left:-47.18px;top:0;width:1198.359px;height:584.2px;max-width:none;object-fit:cover}
+.scene02-video-toggle{display:none;position:absolute;right:16px;top:48px;z-index:1;background:#111c;color:white;border:1px solid #ffffff66;border-radius:8px;padding:9px 14px;font-size:13px;opacity:0;transition:opacity .2s}
+.preview-media.is-image02 .scene02-video-toggle{display:block}
+.preview-media:hover .scene02-video-toggle,.scene02-video-toggle:focus-visible{opacity:1}
+@media(max-width:800px){.scene02-video-toggle{opacity:1}}
+.scene02-guidance{position:absolute;left:369.73px;top:67.28px;display:flex;align-items:center;gap:16.1px;padding:16.1px 27.6px 16.1px 18.4px;background:white;border-radius:18.4px;box-shadow:0 6.9px 23px #121c330d}
+.scene02-guidance>span{width:47.15px;height:47.15px;display:flex;align-items:center;justify-content:center;background:#196eff;border-radius:16.1px}
+.scene02-guidance p{font-size:23px;font-weight:600;white-space:nowrap;line-height:1.2}
+.scene02-controls{position:absolute;left:0;top:621px;width:1104px;height:69px;background:white;display:flex;align-items:center;justify-content:space-between;padding:11.5px 27.6px}
+.scene02-controls button{height:46px;border:0;border-radius:11.5px;font-weight:600}
+.scene02-close{background:#f1f4f7;padding:0 13.8px;font-size:11.5px;color:#111d32}
+.scene02-next{width:207px;background:#196eff;color:white;font-size:13.8px}
+.scene02-controls>p{color:#196eff;font-size:13.8px;font-weight:500}
+@media(prefers-reduced-motion:reduce){.preview-image02{transition:none}}

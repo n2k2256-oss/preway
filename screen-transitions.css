@@ -1,0 +1,12 @@
+.direction .principles article h3{transition:color .22s ease}
+.direction .principles article:hover h3,.direction .principles article:focus h3{color:var(--blue)}
+.direction .principles article:focus-visible{outline:2px solid var(--blue);outline-offset:8px;border-radius:4px}
+.prep-main .prep-screen-next{position:absolute;left:25.2976%;top:20.529%;width:49.4048%;height:57.2487%;object-fit:fill;border-radius:.4167cqw;opacity:0;transition:opacity 1.2s ease;pointer-events:none}
+.prep-main .prep-screen{opacity:1;background:#fff}
+.prep-main.screen-changed .prep-screen-next{opacity:1}
+.review-phone .review-phone-next{position:absolute;left:284px;top:162px;width:256.49px;height:557.642px;object-fit:cover;border-radius:34px;opacity:0;transition:opacity 1.2s ease;pointer-events:none}
+.review-phone [data-node-id="1040:6693"]{opacity:1;background:#fff}
+.review-phone.screen-changed .review-phone-next{opacity:1}
+/* Reset invisibly between visits, then play again on the next entry. */
+.screen-reset .prep-screen,.screen-reset .prep-screen-next,.screen-reset .review-phone-next,.review-phone.screen-reset [data-node-id="1040:6693"]{transition:none}
+@media(prefers-reduced-motion:reduce){.direction .principles article h3,.prep-main .prep-screen,.prep-main .prep-screen-next,.review-phone .review-phone-next,.review-phone [data-node-id="1040:6693"]{transition:none}}
